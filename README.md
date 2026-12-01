@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently working on **Code Scape Labs & Solutions**
 
-- 🌱 I’m currently learning **react js / Next js/Java script/Type Script**
+- 🌱 I’m currently learning ** React JS / Next js/Java script/Type Script**
 
 - 👨‍💻 All of my projects are available at [portfoliyo-manu.vercel.app](portfoliyo-manu.vercel.app)
 
@@ -14,7 +14,6 @@
 
 - ⚡ Fun fact **I'm always up for a coding challenge and love finding creative solutions to complex problems!**
 
-- <p align="left"> <img src="https://komarev.com/ghpvc/?username=manukatharinda&label=Profile%20views&color=0e75b6&style=flat" alt="manukatharinda" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=manukatharinda" alt="manukatharinda" /></a> </p>
 
